@@ -1,0 +1,14 @@
+Package: closecut
+Title: A Short Phrase in Title Case
+Version: 0.1.0
+Authors@R: c(person(given = "Benjamin", family = "Dahl", role = c("aut", "cre"), email = "benjamin@seth.app.byu.edu"),
+             person(given = "Authors of the dependency Rust crates", role = "ctb", comment = "see inst/AUTHORS file for details"))
+Description: One paragraph description of what the package does.
+License: MIT + file LICENSE | Apache License 2.0
+Depends: R (>= 4.3)
+SystemRequirements: Cargo (Rust's package manager), rustc (>= 1.85.1)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/Roxido/TemplateVersion: 26.04.15.13.53
+Config/Roxido/MinCLIVersion: 0.8.0
+Config/roxygen2/version: 8.0.0

@@ -1,0 +1,16 @@
+(^|/)[.][^/]+($|/)
+^.*\.Rproj$
+^[^/]*[.]tar[.]gz
+^justfile$
+^roxido-update[.]txt$
+^[^/]*[.]Rcheck$
+^inst/cargo.log$
+^src/rust/librust\.a
+^src/rust/(.*/)*target
+^src/rust/vendor/
+^src/rust/rbindings/bin/
+^src/rust/rbindings/generate$
+^src/rust/rbindings/README$
+^src/rust/rbindings/wrapper.h$
+^src/Makevars$
+^src/Makevars[.]win$
